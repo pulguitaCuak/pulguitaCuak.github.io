@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Facundo Silva · Desarrollador back-end</title>
+<meta name="claude:search" content="Portfolio editorial y oscuro de un desarrollador back-end Java y Spring Boot con experiencia en desarrollo web y soporte técnico. Fondo negro con estrellas sutiles, una esfera de alambre en 3D, tipografía serif grande, proyectos en lista numerada y contacto por mail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05060a;--tx:#ebe9e4;--mu:#8c8d96;--ln:rgba(255,255,255,.11);--ac:#d9c8a2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#05060a;--tx:#ebe9e4}}
+:root[data-theme="dark"]{--bg:#05060a;--tx:#ebe9e4}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:300;font-size:1.05rem;line-height:1.7;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:0;transition:opacity 3.5s ease .3s}
+body.on #stars{opacity:1}
+main,nav,footer{position:relative;z-index:1}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) 5vw 24px;background:linear-gradient(rgba(5,6,10,.92),rgba(5,6,10,0))}
+nav a{text-decoration:none;font-size:.9rem;margin-left:28px;color:var(--mu);transition:color .2s}
+nav a:hover{color:var(--tx)}
+nav a.lg{margin:0;color:var(--tx);font-family:'Instrument Serif',serif;font-size:1.35rem}
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1.1s ease,transform 1.1s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:1.3s}.d2{transition-delay:1.7s}.d3{transition-delay:2.1s}.d4{transition-delay:2.5s}
+.wrap{max-width:1160px;margin:0 auto;padding:0 5vw}
+#hero{min-height:100vh;min-height:100svh;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:center;padding-top:100px}
+.stage{position:absolute;right:-6vw;top:50%;translate:0 -50%;width:min(680px,62vw);aspect-ratio:1;pointer-events:none}
+.stage canvas{width:100%!important;height:100%!important;display:block}
+.hero-in{position:relative;z-index:2}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(3.6rem,12vw,9.5rem);line-height:.92;letter-spacing:-.02em;margin:.25em 0 .3em}
+h1 em{font-style:italic;color:var(--ac)}
+.intro{max-width:470px;color:#b9b9c0;font-size:1.15rem}
+.links{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.links a{text-decoration:none;border-bottom:1px solid var(--ln);padding-bottom:3px;transition:border-color .2s,color .2s}
+.links a:hover{border-color:var(--ac);color:var(--ac)}
+.foot{position:absolute;left:0;right:0;bottom:34px}
+section.s{padding:110px 0 0}
+.g{display:grid;grid-template-columns:200px 1fr;gap:30px;border-top:1px solid var(--ln);padding-top:26px}
+.g>.mono{padding-top:7px}
+.g p{margin:0 0 16px;max-width:640px;color:#c2c2c9}
+.st{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--ln)}
+.st:first-child{padding-top:0}
+.st span:first-child{color:var(--mu)}
+.pr{display:grid;grid-template-columns:50px 1fr auto 24px;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--ln);text-decoration:none;transition:padding .3s,color .3s}
+a.pr:hover{padding-left:12px;color:var(--ac)}
+.pr h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:1.75rem;line-height:1.1;margin:0 0 6px}
+.pr p{margin:0;color:var(--mu);font-size:.97rem;max-width:520px}
+.pr .mono{white-space:nowrap}
+.ex{display:grid;grid-template-columns:1fr auto;gap:18px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.ex:first-child{padding-top:0}
+.ex span:last-child{color:var(--mu);font-size:.92rem}
+#contact a.big{display:inline-block;font-family:'Instrument Serif',serif;font-size:clamp(1.25rem,5.2vw,3.6rem);line-height:1.1;text-decoration:none;border-bottom:1px solid var(--ln);transition:color .2s,border-color .2s;overflow-wrap:anywhere}
+#contact a.big:hover{color:var(--ac);border-color:var(--ac)}
+footer{padding:90px 5vw calc(34px + env(safe-area-inset-bottom,0px));max-width:1160px;margin:0 auto;display:flex;justify-content:space-between}
+@media(max-width:1000px){.stage{opacity:.6}}
+@media(max-width:760px){.g{grid-template-columns:1fr;gap:12px}.st{grid-template-columns:1fr;gap:2px}.ex{grid-template-columns:1fr;gap:2px}.pr{grid-template-columns:30px 1fr 18px;gap:6px 14px}.pr>span:nth-child(3){grid-column:2}.pr>span:last-child{grid-column:3;grid-row:1}.pr h3{font-size:1.5rem}nav div a:first-child{display:none}nav a{margin-left:18px;font-size:.85rem}nav a.lg{font-size:1.2rem;margin:0}.stage{opacity:.5;width:120vw;right:-38vw;top:44%}.foot{display:none}section.s{padding-top:80px}footer{padding-top:70px}}
+@media(prefers-reduced-motion:reduce){.rv,#stars{transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<nav class="rv d4"><a class="lg" href="#hero">Facundo Silva</a><div><a href="#about">Sobre mí</a><a href="#projects">Proyectos</a><a href="#contact">Contacto</a></div></nav>
+<main>
+<header id="hero">
+  <div class="stage" id="stage"></div>
+  <div class="wrap hero-in">
+    <div class="mono rv d1">Desarrollador back-end · Soporte técnico</div>
+    <h1 class="rv d2">Facundo<br><em>Silva</em></h1>
+    <p class="intro rv d3">Trabajo con Java y Spring Boot. También armo sitios web y vengo de varios años resolviendo problemas de soporte técnico en el momento.</p>
+    <div class="links rv d4"><a href="#projects">Ver proyectos</a><a href="https://github.com/pulguitaCuak" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/facundo-lautaro-silva-vasquez" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="wrap foot rv d4"><span class="mono">Buenos Aires, Argentina</span></div>
+</header>
+
+<div class="wrap">
+<section class="s" id="about"><div class="g"><span class="mono">Sobre mí</span><div>
+  <p>Soy técnico en informática y vivo en Malvinas Argentinas, Buenos Aires. Hoy me enfoco en el back-end con Java y Spring Boot, y estudio Ingeniería Mecánica en la UTN Pacheco.</p>
+  <p>Hago APIs, bases de datos y la parte web que las usa. El soporte técnico me enseñó a pensar en quien está del otro lado: qué se rompe, cuándo y cómo se lo explico.</p>
+</div></div></section>
+
+<section class="s"><div class="g"><span class="mono">Stack</span><div id="stack"></div></div></section>
+
+<section class="s" id="projects"><div class="g"><span class="mono">Proyectos</span><div id="list"></div></div></section>
+
+<section class="s"><div class="g"><span class="mono">Experiencia</span><div>
+  <div class="ex rv"><span>Soporte IT en eventos, Feria Kawai</span><span>En curso</span></div>
+  <div class="ex rv"><span>Técnico informático y redes, Tecnocraft</span><span>Eventos</span></div>
+  <div class="ex rv"><span>Desarrollo web en PHP y MySQL, pasantías en la Técnica N°1</span><span>2024 a 2025</span></div>
+  <div class="ex rv"><span>Soporte técnico freelance</span><span>Independiente</span></div>
+</div></div></section>
+
+<section class="s" id="contact"><div class="g"><span class="mono">Contacto</span><div>
+  <p class="rv">Estoy buscando trabajo en desarrollo web, back-end y soporte técnico.</p>
+  <a class="big rv" href="mailto:Silvafacundo033@gmail.com">Silvafacundo033@gmail.com</a>
+  <div class="links rv"><a href="tel:+5491122481911">+54 9 1122481911</a><a href="https://wa.me/5491122481911" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/in/facundo-lautaro-silva-vasquez" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></div></section>
+</div>
+<footer><span class="mono">© <span id="yr"></span> Facundo Silva</span><span class="mono"><a href="https://github.com/pulguitaCuak" target="_blank" rel="noopener" style="text-decoration:none">GitHub ↗</a></span></footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const GH='pulguitaCuak';
+const STACK=[['Back-end','Java, Spring Boot, Spring Data JPA, Spring Security, JDBC, REST, Redis'],['Front-end','HTML, CSS, JavaScript, Bootstrap'],['Datos','SQL, MySQL'],['Herramientas','Git, GitHub, Jenkins, JIRA, Apache'],['Soporte y redes','Helpdesk, Active Directory, Linux, DHCP, DNS, routing, Ubiquiti']];
+const P=[
+ {t:'Sistema de pañol con Spring Boot',d:'Migración de un sistema PHP de pañol y administración a una sola app Java. En desarrollo.',s:'Java, Spring Boot'},
+ {t:'Sistema de inventario',d:'Inventario del pañol de la Técnica N°1 José de San Martín.',s:'Web',u:'sistema_Pa-ol_Tec_1'},
+ {t:'Robot Delta IoT',d:'Interfaz para programar secuencias de hasta 99 robots delta y enviarlas por MQTT a ESP32, con Raspberry Pi 5, Mosquitto y Node-RED.',s:'ESP32, MQTT',u:'Delta_del_papu'},
+ {t:'Robot de fútbol',d:'Robot con ESP32 controlado con un joystick de PS3 por RF y Bluetooth.',s:'ESP32, C++'},
+ {t:'ESP32 a Raspberry a base de datos',d:'Varios ESP32 envían datos a una Raspberry que los guarda en una base de datos.',s:'IoT, SQL'},
+ {t:'CRUD con PHP y MySQL',d:'Práctica de CRUD completo con PHP y MySQL.',s:'PHP, MySQL',u:'Crud-PHP'}
+];
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('stack').innerHTML=STACK.map(r=>'<div class="st rv"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>').join('');
+document.getElementById('list').innerHTML=P.map((p,i)=>{
+ const n=String(i+1).padStart(2,'0'),b='<span class="mono">'+n+'</span><div><h3>'+p.t+'</h3><p>'+p.d+'</p></div><span class="mono" '+(p.u?'data-repo="'+p.u+'"':'')+'>'+p.s+'</span><span>'+(p.u?'↗':'')+'</span>';
+ return p.u?'<a class="pr rv" href="https://github.com/'+GH+'/'+p.u+'" target="_blank" rel="noopener">'+b+'</a>':'<div class="pr rv">'+b+'</div>'}).join('');
+
+// GitHub público: agrega la fecha del último push a cada repo
+(async function(){try{
+ const r=await fetch('https://api.github.com/users/'+GH+'/repos?per_page=100');if(!r.ok)return;
+ (await r.json()).forEach(x=>document.querySelectorAll('[data-repo="'+x.name+'"]').forEach(e=>{e.textContent+=' · '+new Date(x.pushed_at).toLocaleDateString('es-AR',{month:'short',year:'numeric'})}));
+}catch(e){}})();
+
+// estrellas
+(function(){
+ const c=document.getElementById('stars'),x=c.getContext('2d');let W,H,s=[],mx=0,my=0,tx=0,ty=0;
+ const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function rs(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+  s=Array.from({length:Math.floor(W*H/7000)},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*.8+.2,r:Math.random()*.9+.25,p:Math.random()*6.28,v:Math.random()*.015+.004}))}
+ addEventListener('resize',rs);rs();
+ addEventListener('pointermove',e=>{tx=e.clientX/W-.5;ty=e.clientY/H-.5});
+ (function f(){mx+=(tx-mx)*.03;my+=(ty-my)*.03;x.clearRect(0,0,W,H);x.fillStyle='#fff';
+  for(const o of s){o.p+=o.v;x.globalAlpha=(.3+.6*Math.abs(Math.sin(o.p)))*o.z*.8;x.beginPath();x.arc((o.x-mx*24*o.z+W)%W,(o.y-my*24*o.z+H)%H,o.r*o.z+.15,0,6.28);x.fill()}
+  if(!red)requestAnimationFrame(f)})();
+})();
+
+// esfera 3D de alambre
+(function(){
+ const box=document.getElementById('stage');if(!window.THREE||!box)return;
+ const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.z=7.5;
+ const ren=new THREE.WebGLRenderer({antialias:true,alpha:true});ren.setPixelRatio(Math.min(devicePixelRatio||1,2));box.appendChild(ren.domElement);
+ const g=new THREE.Group();sc.add(g);
+ const line=(geo,op,col)=>new THREE.LineSegments(new THREE.WireframeGeometry(geo),new THREE.LineBasicMaterial({color:col||0xebe9e4,transparent:true,opacity:op}));
+ const a=line(new THREE.IcosahedronGeometry(2.3,2),.3),b=line(new THREE.IcosahedronGeometry(1.5,1),.22,0xd9c8a2);g.add(a,b);
+ const N=900,pos=new Float32Array(N*3);
+ for(let i=0;i<N;i++){const t=Math.random()*6.283,r=3.3+Math.random()*.5;pos[i*3]=Math.cos(t)*r;pos[i*3+1]=(Math.random()-.5)*.1;pos[i*3+2]=Math.sin(t)*r}
+ const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ const ring=new THREE.Points(pg,new THREE.PointsMaterial({color:0xebe9e4,size:.022,transparent:true,opacity:.6}));ring.rotation.x=.38;ring.rotation.z=.2;g.add(ring);
+ function size(){const w=box.clientWidth;if(!w)return;ren.setSize(w,w,false)}
+ addEventListener('resize',size);size();
+ let t=0,vis=true,mx=0,my=0,sx=0,sy=0;
+ addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(box);
+ function draw(){sx+=(mx-sx)*.04;sy+=(my-sy)*.04;
+  a.rotation.y=t*.18+scrollY*.0015;a.rotation.x=t*.06;b.rotation.y=-t*.28;b.rotation.z=t*.07;ring.rotation.y=t*.1;
+  g.rotation.y=sx*.7;g.rotation.x=sy*.5;ren.render(sc,cam)}
+ (function loop(){if(red){draw();return}requestAnimationFrame(loop);if(!vis)return;t+=.01;draw()})();
+})();
+
+// entrada desde el negro
+let go1=false;
+function go(){if(go1)return;go1=true;document.body.classList.add('on');
+ document.querySelectorAll('#hero .rv, nav.rv').forEach(e=>e.classList.add('in'));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll('.wrap .rv').forEach(e=>io.observe(e));}
+addEventListener('load',()=>setTimeout(go,400));setTimeout(go,2500);
+</script>
+</body>
+</html>
